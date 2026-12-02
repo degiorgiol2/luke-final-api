@@ -1,0 +1,6 @@
+﻿azure-functions
+azure-data-tables
+azure-identity
+azure-keyvault-secrets
+azure-monitor-opentelemetry
+azure-data-tables
